@@ -3,15 +3,15 @@
   "species": "cat",
   "seed": 1,
   "needs": {
-    "hunger": 94.9,
-    "energy": 100,
-    "curiosity": 93.8,
+    "hunger": 99.7,
+    "energy": 97.8,
+    "curiosity": 98.1,
     "affection": 0
   },
   "position": [
-    -16.5,
+    -11.5,
     0,
-    10.5
+    11.5
   ],
   "mood": "calm",
   "feelings": {
@@ -19,14 +19,13 @@
     "arousal": 0.3
   },
   "intention": {
-    "type": "nap",
-    "targetId": "sunbeam",
-    "startedAt": "2026-12-02T09:00:47.199Z",
-    "seed": 514360484,
-    "reason": "There was a warm patch of sun and it was calling me."
+    "type": "sit",
+    "startedAt": "2026-12-03T11:25:54.698Z",
+    "seed": 692350180,
+    "reason": "I am resting my eyes. And the rest of me."
   },
   "stored": {},
-  "lastTickAt": "2026-12-02T09:01:58.648Z",
+  "lastTickAt": "2026-12-03T11:26:00.819Z",
   "asleep": false,
   "timezone": "UTC"
 }
