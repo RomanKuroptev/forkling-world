@@ -3,15 +3,15 @@
   "species": "cat",
   "seed": 1,
   "needs": {
-    "hunger": 78.8,
-    "energy": 97.5,
-    "curiosity": 100,
+    "hunger": 86.1,
+    "energy": 100,
+    "curiosity": 56.3,
     "affection": 0
   },
   "position": [
-    -14.5,
+    -11.5,
     0,
-    5.5
+    11.5
   ],
   "mood": "calm",
   "feelings": {
@@ -19,14 +19,13 @@
     "arousal": 0.3
   },
   "intention": {
-    "type": "watch",
-    "targetId": "perch",
-    "startedAt": "2026-12-04T16:16:06.899Z",
-    "seed": 1891428353,
-    "reason": "Everything looks better from up high."
+    "type": "sleep",
+    "startedAt": "2026-12-04T23:21:12.498Z",
+    "seed": 1779634589,
+    "reason": "It is dark. I am sleeping. Do not wake me."
   },
   "stored": {},
-  "lastTickAt": "2026-12-04T16:16:46.207Z",
-  "asleep": false,
+  "lastTickAt": "2026-12-04T23:22:33.996Z",
+  "asleep": true,
   "timezone": "UTC"
 }
