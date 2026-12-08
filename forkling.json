@@ -3,15 +3,15 @@
   "species": "cat",
   "seed": 1,
   "needs": {
-    "hunger": 59.8,
-    "energy": 100,
-    "curiosity": 62,
+    "hunger": 99.2,
+    "energy": 98.6,
+    "curiosity": 100,
     "affection": 0
   },
   "position": [
-    -9.5,
+    -14.5,
     0,
-    15.5
+    12.5
   ],
   "mood": "calm",
   "feelings": {
@@ -19,13 +19,13 @@
     "arousal": 0.3
   },
   "intention": {
-    "type": "sleep",
-    "startedAt": "2026-12-07T23:48:01.998Z",
-    "seed": 604129239,
-    "reason": "It is dark. I am sleeping. Do not wake me."
+    "type": "sit",
+    "startedAt": "2026-12-08T09:04:32.599Z",
+    "seed": 1350473013,
+    "reason": "I am resting my eyes. And the rest of me."
   },
   "stored": {},
-  "lastTickAt": "2026-12-07T23:49:40.099Z",
-  "asleep": true,
+  "lastTickAt": "2026-12-08T09:04:33.276Z",
+  "asleep": false,
   "timezone": "UTC"
 }
