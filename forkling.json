@@ -3,13 +3,13 @@
   "species": "cat",
   "seed": 1,
   "needs": {
-    "hunger": 82.7,
-    "energy": 62.6,
-    "curiosity": 99.8,
+    "hunger": 96.8,
+    "energy": 100,
+    "curiosity": 78.1,
     "affection": 0
   },
   "position": [
-    -9.5,
+    -13.5,
     0,
     15.5
   ],
@@ -19,13 +19,13 @@
     "arousal": 0.3
   },
   "intention": {
-    "type": "stretch",
-    "startedAt": "2026-12-18T23:12:56.899Z",
-    "seed": 122526108,
-    "reason": "Everything needed lengthening."
+    "type": "sleep",
+    "startedAt": "2026-12-19T02:17:05.299Z",
+    "seed": 1277440588,
+    "reason": "It is dark. I am sleeping. Do not wake me."
   },
   "stored": {},
-  "lastTickAt": "2026-12-18T23:12:58.464Z",
-  "asleep": false,
+  "lastTickAt": "2026-12-19T02:18:22.497Z",
+  "asleep": true,
   "timezone": "UTC"
 }
