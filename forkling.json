@@ -3,9 +3,9 @@
   "species": "cat",
   "seed": 1,
   "needs": {
-    "hunger": 79.8,
+    "hunger": 76.4,
     "energy": 100,
-    "curiosity": 61.1,
+    "curiosity": 57.7,
     "affection": 0
   },
   "position": [
@@ -20,12 +20,12 @@
   },
   "intention": {
     "type": "sleep",
-    "startedAt": "2026-12-20T00:07:21.399Z",
-    "seed": 1273121639,
+    "startedAt": "2026-12-20T05:00:00.100Z",
+    "seed": 455561948,
     "reason": "It is dark. I am sleeping. Do not wake me."
   },
   "stored": {},
-  "lastTickAt": "2026-12-20T00:08:29.872Z",
+  "lastTickAt": "2026-12-20T05:01:42.804Z",
   "asleep": true,
   "timezone": "UTC"
 }
